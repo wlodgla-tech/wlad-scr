@@ -1,23 +1,5 @@
 [
   {
-    "time": "2026-11-25T23:48:55.220063+00:00",
-    "ticker": "AAPL",
-    "type": "FALSE_BREAKOUT_DOWN",
-    "detail": "рівень ≈354.4100 (support) пробитий і ціна повернулась назад"
-  },
-  {
-    "time": "2026-11-26T05:31:56.175603+00:00",
-    "ticker": "GC=F",
-    "type": "NEAR_SUPPORT",
-    "detail": "ціна +0.05% від рівня підтримки ≈3618.5000"
-  },
-  {
-    "time": "2026-11-26T05:31:56.175603+00:00",
-    "ticker": "GC=F",
-    "type": "NEAR_RESISTANCE",
-    "detail": "ціна -0.25% від рівня опору ≈3629.6001"
-  },
-  {
     "time": "2026-11-26T05:31:56.175603+00:00",
     "ticker": "GC=F",
     "type": "FALSE_BREAKOUT_DOWN",
@@ -358,5 +340,23 @@
     "ticker": "BTC-USD",
     "type": "FALSE_BREAKOUT_DOWN",
     "detail": "рівень ≈59199.0195 (support) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2026-11-29T12:33:37.099247+00:00",
+    "ticker": "BTC-USD",
+    "type": "NEAR_SUPPORT",
+    "detail": "ціна +0.08% від рівня підтримки ≈58656.2617"
+  },
+  {
+    "time": "2026-11-29T12:33:37.099247+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_DOWN",
+    "detail": "рівень ≈58656.2617 (support) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2026-11-29T12:33:37.099247+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_UP",
+    "detail": "рівень ≈58889.4492 (resistance) пробитий і ціна повернулась назад"
   }
 ]
