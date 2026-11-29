@@ -1,29 +1,5 @@
 [
   {
-    "time": "2026-11-26T05:31:56.175603+00:00",
-    "ticker": "GC=F",
-    "type": "FALSE_BREAKOUT_DOWN",
-    "detail": "рівень ≈3606.3999 (support) пробитий і ціна повернулась назад"
-  },
-  {
-    "time": "2026-11-26T05:31:56.175603+00:00",
-    "ticker": "GC=F",
-    "type": "FALSE_BREAKOUT_UP",
-    "detail": "рівень ≈3629.6001 (resistance) пробитий і ціна повернулась назад"
-  },
-  {
-    "time": "2026-11-26T05:31:56.823681+00:00",
-    "ticker": "CL=F",
-    "type": "RSI_OVERBOUGHT",
-    "detail": "RSI=70.5 (&gt;70) — зона перекупленості"
-  },
-  {
-    "time": "2026-11-26T05:31:56.823681+00:00",
-    "ticker": "CL=F",
-    "type": "NEAR_SUPPORT",
-    "detail": "ціна -0.31% від рівня підтримки ≈84.6800"
-  },
-  {
     "time": "2026-11-26T05:31:56.823681+00:00",
     "ticker": "CL=F",
     "type": "NEAR_RESISTANCE",
@@ -358,5 +334,29 @@
     "ticker": "BTC-USD",
     "type": "FALSE_BREAKOUT_UP",
     "detail": "рівень ≈58889.4492 (resistance) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2026-11-29T20:51:51.239443+00:00",
+    "ticker": "BTC-USD",
+    "type": "NEAR_SUPPORT",
+    "detail": "ціна -0.20% від рівня підтримки ≈60287.4688"
+  },
+  {
+    "time": "2026-11-29T20:51:51.239443+00:00",
+    "ticker": "BTC-USD",
+    "type": "NEAR_RESISTANCE",
+    "detail": "ціна -0.05% від рівня опору ≈60200.0000"
+  },
+  {
+    "time": "2026-11-29T20:51:51.239443+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_DOWN",
+    "detail": "рівень ≈59846.3711 (support) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2026-11-29T20:51:51.239443+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_UP",
+    "detail": "рівень ≈60287.4688 (resistance) пробитий і ціна повернулась назад"
   }
 ]
