@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "daily_spent_gbp": 0.0,
+  "date": "2026-12-13",
+  "daily_spent_gbp": 600.0,
   "positions": {
     "SHEL.L": {
       "qty": 2.6802,
@@ -188,32 +188,29 @@
       "mode": null,
       "entry_bar": "2026-12-08",
       "last_price": 179.8300018310547
+    },
+    "VLTO": {
+      "qty": 2.5949,
+      "buy_price": 115.61000061035156,
+      "peak_price": 115.61000061035156,
+      "t212_ticker": "VLTO_VIRTUAL",
+      "opened": "2026-12-13T06:09:41.624400+00:00",
+      "stop_pct": 7.0,
+      "mode": null,
+      "entry_bar": "2026-12-11"
+    },
+    "COLO-B.CO": {
+      "qty": 5.6338,
+      "buy_price": 479.29998779296875,
+      "peak_price": 479.29998779296875,
+      "t212_ticker": "COLO-B.CO_VIRTUAL",
+      "opened": "2026-12-13T06:09:42.287024+00:00",
+      "stop_pct": 7.0,
+      "mode": null,
+      "entry_bar": "2026-12-11"
     }
   },
   "trade_log": [
-    {
-      "ticker": "MAERSK-B.CO",
-      "action": "SELL",
-      "reason": "NEAR_RESISTANCE",
-      "qty": 0.1175,
-      "price": 22870.0,
-      "ok": true,
-      "dry_run": true,
-      "detail": "(dry-run) SELL 0.1175 x MAERSK-B.CO_VIRTUAL",
-      "time": "2026-10-25T09:31:08.022205+00:00"
-    },
-    {
-      "ticker": "MAERSK-B.CO",
-      "action": "BUY",
-      "reason": "NEAR_SUPPORT",
-      "qty": 0.1175,
-      "price": 22870.0,
-      "value_gbp": 300.0,
-      "ok": true,
-      "dry_run": true,
-      "detail": "(dry-run) BUY 0.1175 x MAERSK-B.CO_VIRTUAL",
-      "time": "2026-10-25T10:01:39.905774+00:00"
-    },
     {
       "ticker": "MAERSK-B.CO",
       "action": "SELL",
@@ -764,6 +761,30 @@
       "dry_run": true,
       "detail": "(dry-run) SELL 0.8707 x MPC_VIRTUAL",
       "time": "2026-12-12T15:52:00.514014+00:00"
+    },
+    {
+      "ticker": "VLTO",
+      "action": "BUY",
+      "reason": "NEAR_SUPPORT",
+      "qty": 2.5949,
+      "price": 115.61000061035156,
+      "value_gbp": 300.0,
+      "ok": true,
+      "dry_run": true,
+      "detail": "(dry-run) BUY 2.5949 x VLTO_VIRTUAL",
+      "time": "2026-12-13T06:09:41.624390+00:00"
+    },
+    {
+      "ticker": "COLO-B.CO",
+      "action": "BUY",
+      "reason": "NEAR_SUPPORT",
+      "qty": 5.6338,
+      "price": 479.29998779296875,
+      "value_gbp": 300.0,
+      "ok": true,
+      "dry_run": true,
+      "detail": "(dry-run) BUY 5.6338 x COLO-B.CO_VIRTUAL",
+      "time": "2026-12-13T06:09:42.287013+00:00"
     }
   ],
   "cumulative_pnl_gbp": -96.66,
@@ -784,7 +805,7 @@
   ],
   "report_sent": "2026-11-25",
   "radar": {
-    "updated": "2026-12-12T15:52:02.958257+00:00",
+    "updated": "2026-12-13T06:09:42.762133+00:00",
     "items": [
       {
         "ticker": "YUM",

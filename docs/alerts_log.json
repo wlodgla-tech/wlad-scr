@@ -1,11 +1,5 @@
 [
   {
-    "time": "2026-12-09T11:08:55.332867+00:00",
-    "ticker": "BTC-USD",
-    "type": "FALSE_BREAKOUT_UP",
-    "detail": "рівень ≈48727.2188 (resistance) пробитий і ціна повернулась назад"
-  },
-  {
     "time": "2026-12-10T01:29:25.388808+00:00",
     "ticker": "SB=F",
     "type": "NEAR_SUPPORT",
@@ -358,5 +352,11 @@
     "ticker": "BTC-USD",
     "type": "FALSE_BREAKOUT_UP",
     "detail": "рівень ≈48124.3906 (resistance) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2026-12-13T06:08:48.701423+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_DOWN",
+    "detail": "рівень ≈48128.9883 (support) пробитий і ціна повернулась назад"
   }
 ]
