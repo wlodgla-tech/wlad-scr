@@ -631,5 +631,7 @@
   "NEAR_SUPPORT_17.05": true,
   "FALSE_BREAKOUT_DOWN_17.05": true,
   "NEAR_SUPPORT_17.09": true,
-  "FALSE_BREAKOUT_UP_17.09": true
+  "FALSE_BREAKOUT_UP_17.09": true,
+  "NEAR_SUPPORT_17.0": true,
+  "FALSE_BREAKOUT_UP_17.0": true
 }
