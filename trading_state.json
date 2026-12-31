@@ -10,7 +10,7 @@
       "opened": "2026-10-08T11:19:58.572016+00:00",
       "stop_pct": 20.0,
       "mode": "TREND",
-      "last_price": 38.875
+      "last_price": 39.17
     },
     "TSCO.L": {
       "qty": 59.7566,
@@ -20,7 +20,7 @@
       "opened": "2026-10-08T11:42:59.754950+00:00",
       "stop_pct": 20.0,
       "mode": "TREND",
-      "last_price": 5.292000122070313
+      "last_price": 5.2940002441406255
     },
     "ABBV": {
       "qty": 1.1012,
@@ -70,7 +70,7 @@
       "opened": "2026-10-20T08:30:24.588244+00:00",
       "stop_pct": 20.0,
       "mode": "TREND",
-      "last_price": 6.96
+      "last_price": 6.947999877929687
     },
     "CRL": {
       "qty": 0.8659,
@@ -90,7 +90,7 @@
       "opened": "2026-10-22T15:55:03.127369+00:00",
       "stop_pct": 20.0,
       "mode": "TREND",
-      "last_price": 45.709999084472656
+      "last_price": 45.599998474121094
     },
     "VEEV": {
       "qty": 0.9344,
@@ -110,7 +110,7 @@
       "opened": "2026-10-23T16:01:29.300769+00:00",
       "stop_pct": 20.0,
       "mode": "TREND",
-      "last_price": 4249.0
+      "last_price": 4268.0
     },
     "LONN.SW": {
       "qty": 0.5226,
@@ -154,7 +154,7 @@
       "stop_pct": 20.0,
       "mode": "TREND",
       "entry_bar": "2026-11-04",
-      "last_price": 928.4000244140625
+      "last_price": 934.0
     },
     "WKL.AS": {
       "qty": 3.9467,
@@ -165,7 +165,7 @@
       "stop_pct": 20.0,
       "mode": "TREND",
       "entry_bar": "2026-11-04",
-      "last_price": 97.73999786376953
+      "last_price": 97.68000030517578
     },
     "OKTA": {
       "qty": 1.2922,
@@ -198,7 +198,7 @@
       "stop_pct": 7.0,
       "mode": null,
       "entry_bar": "2026-12-11",
-      "last_price": 481.8999938964844
+      "last_price": 479.0
     },
     "CTSH": {
       "qty": 4.9164,
@@ -807,7 +807,7 @@
   ],
   "report_sent": "2026-12-30",
   "radar": {
-    "updated": "2026-12-31T02:52:59.310469+00:00",
+    "updated": "2026-12-31T09:59:54.329508+00:00",
     "items": [
       {
         "ticker": "MSI",
@@ -830,16 +830,6 @@
         "cur": "$"
       },
       {
-        "ticker": "G.MI",
-        "sector": "Інше:G.MI",
-        "price": 46.07,
-        "trigger": 46.09,
-        "distance_pct": 0.04,
-        "stop": 36.872,
-        "stop_pct": 20.0,
-        "cur": "€"
-      },
-      {
         "ticker": "ZURN.SW",
         "sector": "Інше:ZURN.SW",
         "price": 699.2,
@@ -848,36 +838,6 @@
         "stop": 559.68,
         "stop_pct": 20.0,
         "cur": "CHF "
-      },
-      {
-        "ticker": "AUTO.L",
-        "sector": "Інше:AUTO.L",
-        "price": 5.822,
-        "trigger": 5.826,
-        "distance_pct": 0.07,
-        "stop": 4.6608,
-        "stop_pct": 20.0,
-        "cur": "£"
-      },
-      {
-        "ticker": "DCC.L",
-        "sector": "Інше:DCC.L",
-        "price": 64.8,
-        "trigger": 64.85,
-        "distance_pct": 0.08,
-        "stop": 51.88,
-        "stop_pct": 20.0,
-        "cur": "£"
-      },
-      {
-        "ticker": "SMT.L",
-        "sector": "Інше:SMT.L",
-        "price": 16.23,
-        "trigger": 16.245,
-        "distance_pct": 0.09,
-        "stop": 12.996,
-        "stop_pct": 20.0,
-        "cur": "£"
       },
       {
         "ticker": "FOXA",
@@ -900,32 +860,22 @@
         "cur": "$"
       },
       {
-        "ticker": "ALV.DE",
-        "sector": "Інше:ALV.DE",
-        "price": 485.5,
-        "trigger": 486.0,
-        "distance_pct": 0.1,
-        "stop": 388.8,
-        "stop_pct": 20.0,
-        "cur": "€"
-      },
-      {
-        "ticker": "ORA.PA",
-        "sector": "Інше:ORA.PA",
-        "price": 17.235,
-        "trigger": 17.255,
-        "distance_pct": 0.12,
-        "stop": 13.804,
-        "stop_pct": 20.0,
-        "cur": "€"
-      },
-      {
         "ticker": "KPN.AS",
         "sector": "Інше:KPN.AS",
-        "price": 4.831,
-        "trigger": 4.837,
-        "distance_pct": 0.12,
-        "stop": 3.8696,
+        "price": 4.836,
+        "trigger": 4.841,
+        "distance_pct": 0.1,
+        "stop": 3.8728,
+        "stop_pct": 20.0,
+        "cur": "€"
+      },
+      {
+        "ticker": "HO.PA",
+        "sector": "Інше:HO.PA",
+        "price": 287.8,
+        "trigger": 288.1,
+        "distance_pct": 0.1,
+        "stop": 230.48,
         "stop_pct": 20.0,
         "cur": "€"
       },
@@ -940,24 +890,34 @@
         "cur": "$"
       },
       {
-        "ticker": "ERIC-B.ST",
-        "sector": "Інше:ERIC-B.ST",
-        "price": 112.55,
-        "trigger": 112.75,
-        "distance_pct": 0.18,
-        "stop": 90.2,
-        "stop_pct": 20.0,
-        "cur": "kr "
-      },
-      {
-        "ticker": "CTEC.L",
-        "sector": "Інше:CTEC.L",
-        "price": 2.958,
-        "trigger": 2.964,
-        "distance_pct": 0.2,
-        "stop": 2.3712,
+        "ticker": "SPX.L",
+        "sector": "Інше:SPX.L",
+        "price": 79.2848,
+        "trigger": 79.4,
+        "distance_pct": 0.15,
+        "stop": 63.52,
         "stop_pct": 20.0,
         "cur": "£"
+      },
+      {
+        "ticker": "CCC.L",
+        "sector": "Інше:CCC.L",
+        "price": 52.5701,
+        "trigger": 52.65,
+        "distance_pct": 0.15,
+        "stop": 42.12,
+        "stop_pct": 20.0,
+        "cur": "£"
+      },
+      {
+        "ticker": "ORA.PA",
+        "sector": "Інше:ORA.PA",
+        "price": 17.24,
+        "trigger": 17.275,
+        "distance_pct": 0.2,
+        "stop": 13.82,
+        "stop_pct": 20.0,
+        "cur": "€"
       },
       {
         "ticker": "IBM",
@@ -968,16 +928,6 @@
         "stop": 228.952,
         "stop_pct": 20.0,
         "cur": "$"
-      },
-      {
-        "ticker": "MUV2.DE",
-        "sector": "Інше:MUV2.DE",
-        "price": 598.4,
-        "trigger": 599.8,
-        "distance_pct": 0.23,
-        "stop": 479.84,
-        "stop_pct": 20.0,
-        "cur": "€"
       },
       {
         "ticker": "KMI",
@@ -1010,34 +960,24 @@
         "cur": "$"
       },
       {
-        "ticker": "FCIT.L",
-        "sector": "Інше:FCIT.L",
-        "price": 3.424,
-        "trigger": 3.434,
-        "distance_pct": 0.29,
-        "stop": 2.7472,
+        "ticker": "BAB.L",
+        "sector": "Інше:BAB.L",
+        "price": 12.475,
+        "trigger": 12.51,
+        "distance_pct": 0.28,
+        "stop": 10.008,
         "stop_pct": 20.0,
         "cur": "£"
       },
       {
-        "ticker": "PSH.L",
-        "sector": "Інше:PSH.L",
-        "price": 40.3,
-        "trigger": 40.4182,
+        "ticker": "HSX.L",
+        "sector": "Інше:HSX.L",
+        "price": 20.82,
+        "trigger": 20.88,
         "distance_pct": 0.29,
-        "stop": 32.3346,
+        "stop": 16.704,
         "stop_pct": 20.0,
         "cur": "£"
-      },
-      {
-        "ticker": "SAN.PA",
-        "sector": "Інше:SAN.PA",
-        "price": 100.5,
-        "trigger": 100.8,
-        "distance_pct": 0.3,
-        "stop": 80.64,
-        "stop_pct": 20.0,
-        "cur": "€"
       },
       {
         "ticker": "CAH",
@@ -1050,14 +990,14 @@
         "cur": "$"
       },
       {
-        "ticker": "RWE.DE",
-        "sector": "Інше:RWE.DE",
-        "price": 60.8,
-        "trigger": 61.0,
+        "ticker": "ADM.L",
+        "sector": "Інше:ADM.L",
+        "price": 41.88,
+        "trigger": 42.02,
         "distance_pct": 0.33,
-        "stop": 48.8,
+        "stop": 33.616,
         "stop_pct": 20.0,
-        "cur": "€"
+        "cur": "£"
       },
       {
         "ticker": "NDAQ",
@@ -1070,14 +1010,54 @@
         "cur": "$"
       },
       {
-        "ticker": "SMIN.L",
-        "sector": "Інше:SMIN.L",
-        "price": 28.66,
-        "trigger": 28.78,
-        "distance_pct": 0.42,
-        "stop": 23.024,
+        "ticker": "ENEL.MI",
+        "sector": "Інше:ENEL.MI",
+        "price": 10.078,
+        "trigger": 10.116,
+        "distance_pct": 0.38,
+        "stop": 8.0928,
+        "stop_pct": 20.0,
+        "cur": "€"
+      },
+      {
+        "ticker": "CRDA.L",
+        "sector": "Інше:CRDA.L",
+        "price": 40.98,
+        "trigger": 41.14,
+        "distance_pct": 0.39,
+        "stop": 32.912,
         "stop_pct": 20.0,
         "cur": "£"
+      },
+      {
+        "ticker": "BBY.L",
+        "sector": "Інше:BBY.L",
+        "price": 9.73,
+        "trigger": 9.77,
+        "distance_pct": 0.41,
+        "stop": 7.816,
+        "stop_pct": 20.0,
+        "cur": "£"
+      },
+      {
+        "ticker": "SMT.L",
+        "sector": "Інше:SMT.L",
+        "price": 16.1759,
+        "trigger": 16.245,
+        "distance_pct": 0.43,
+        "stop": 12.996,
+        "stop_pct": 20.0,
+        "cur": "£"
+      },
+      {
+        "ticker": "TEF.MC",
+        "sector": "Інше:TEF.MC",
+        "price": 3.74,
+        "trigger": 3.756,
+        "distance_pct": 0.43,
+        "stop": 3.0048,
+        "stop_pct": 20.0,
+        "cur": "€"
       },
       {
         "ticker": "VZ",
@@ -1090,16 +1070,6 @@
         "cur": "$"
       },
       {
-        "ticker": "RACE.MI",
-        "sector": "Інше:RACE.MI",
-        "price": 386.2,
-        "trigger": 387.9,
-        "distance_pct": 0.44,
-        "stop": 310.32,
-        "stop_pct": 20.0,
-        "cur": "€"
-      },
-      {
         "ticker": "TRGP",
         "sector": "Промисловість/енергетика",
         "price": 318.68,
@@ -1108,6 +1078,36 @@
         "stop": 256.112,
         "stop_pct": 20.0,
         "cur": "$"
+      },
+      {
+        "ticker": "CS.PA",
+        "sector": "Інше:CS.PA",
+        "price": 48.85,
+        "trigger": 49.08,
+        "distance_pct": 0.47,
+        "stop": 39.264,
+        "stop_pct": 20.0,
+        "cur": "€"
+      },
+      {
+        "ticker": "MCD",
+        "sector": "Споживчі товари",
+        "price": 288.72,
+        "trigger": 290.14,
+        "distance_pct": 0.49,
+        "stop": 232.112,
+        "stop_pct": 20.0,
+        "cur": "$"
+      },
+      {
+        "ticker": "ALW.L",
+        "sector": "Інше:ALW.L",
+        "price": 13.93,
+        "trigger": 14.0,
+        "distance_pct": 0.5,
+        "stop": 11.2,
+        "stop_pct": 20.0,
+        "cur": "£"
       }
     ]
   },
