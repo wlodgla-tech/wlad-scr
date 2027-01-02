@@ -1,35 +1,5 @@
 [
   {
-    "time": "2026-12-31T02:51:57.802725+00:00",
-    "ticker": "BTC-USD",
-    "type": "NEAR_RESISTANCE",
-    "detail": "ціна -0.04% від рівня опору ≈51015.1406"
-  },
-  {
-    "time": "2026-12-31T02:51:57.802725+00:00",
-    "ticker": "BTC-USD",
-    "type": "FALSE_BREAKOUT_DOWN",
-    "detail": "рівень ≈50018.1484 (support) пробитий і ціна повернулась назад"
-  },
-  {
-    "time": "2026-12-31T02:51:57.802725+00:00",
-    "ticker": "BTC-USD",
-    "type": "FALSE_BREAKOUT_UP",
-    "detail": "рівень ≈51085.9297 (resistance) пробитий і ціна повернулась назад"
-  },
-  {
-    "time": "2026-12-31T09:58:55.079797+00:00",
-    "ticker": "SB=F",
-    "type": "NEAR_SUPPORT",
-    "detail": "ціна +0.47% від рівня підтримки ≈16.9700"
-  },
-  {
-    "time": "2026-12-31T09:58:55.079797+00:00",
-    "ticker": "SB=F",
-    "type": "FALSE_BREAKOUT_DOWN",
-    "detail": "рівень ≈16.9700 (support) пробитий і ціна повернулась назад"
-  },
-  {
     "time": "2026-12-31T09:58:55.816297+00:00",
     "ticker": "GC=F",
     "type": "NEAR_SUPPORT",
@@ -358,5 +328,35 @@
     "ticker": "BTC-USD",
     "type": "FALSE_BREAKOUT_UP",
     "detail": "рівень ≈46805.9609 (resistance) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2027-01-02T07:09:55.879489+00:00",
+    "ticker": "BTC-USD",
+    "type": "RSI_OVERSOLD",
+    "detail": "RSI=27.8 (&lt;30) — зона перепроданості"
+  },
+  {
+    "time": "2027-01-02T07:09:55.879489+00:00",
+    "ticker": "BTC-USD",
+    "type": "NEAR_SUPPORT",
+    "detail": "ціна +0.22% від рівня підтримки ≈46805.9609"
+  },
+  {
+    "time": "2027-01-02T07:09:55.879489+00:00",
+    "ticker": "BTC-USD",
+    "type": "NEAR_RESISTANCE",
+    "detail": "ціна -0.23% від рівня опору ≈47017.7188"
+  },
+  {
+    "time": "2027-01-02T07:09:55.879489+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_DOWN",
+    "detail": "рівень ≈46805.9609 (support) пробитий і ціна повернулась назад"
+  },
+  {
+    "time": "2027-01-02T07:09:55.879489+00:00",
+    "ticker": "BTC-USD",
+    "type": "FALSE_BREAKOUT_UP",
+    "detail": "рівень ≈47107.2109 (resistance) пробитий і ціна повернулась назад"
   }
 ]
